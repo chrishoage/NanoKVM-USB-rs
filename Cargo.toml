@@ -75,7 +75,7 @@ wl-clipboard-rs = "0.9.3"
 [dev-dependencies]
 proptest = "1"
 # PTYs let transport tests exercise real serial I/O without hardware.
-nix = { version = "0.31", features = ["term", "fs", "poll"] }
+nix = { version = "0.32", features = ["term", "fs", "poll"] }
 # Keep the UI test harness on the same egui release line.
 egui_kittest = { version = "0.33", features = ["wgpu", "snapshot"] }
 # The test harness enables egui/accesskit, so egui-winit must enable its matching
